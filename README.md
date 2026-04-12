@@ -157,7 +157,7 @@ npm start
 ## 📌 Future Improvements
 
 * AI memory for personalized conversations
-* Voice-based interaction
+* Features like screen time control and exercise reminder
 * Mobile app version
 * Deployment on cloud (AWS / Render / Vercel)
 
@@ -165,15 +165,16 @@ npm start
 
 ## 🤝 Contributors
 
-* Siddhant2528
+* Tanvi07n
 * harshcodes321
+* Devesh0777
+* shwetagore19
 
 ---
 
 ## 📄 Documentation
 
-Detailed project documentation is available here:
-👉 
+Detailed project documentation is available in the repo itself (Baymax_Documentation.pdf)
 
 ---
 
